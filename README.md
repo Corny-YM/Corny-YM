@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **React, Vue**
 
-- 👨‍💻 All of my projects are available at [https://cornyportfolio.netlify.app/](https://cornyportfolio.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://cokyo-portfolio.netlify.app/](https://cokyo-portfolio.netlify.app/)
 
 - 💬 Ask me about **TS, JS, PHP**
 
