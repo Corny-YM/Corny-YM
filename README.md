@@ -1,30 +1,92 @@
-<h1 align="center">Hi 👋, I'm Corny</h1>
-<h3 align="center">Not the main character</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=corny&label=Profile%20views&color=0e75b6&style=flat" alt="corny" /> </p>
+# Hi 👋, I'm Corny
 
-- 🌱 I’m currently learning **React, Vue**
+### Not the main character — just the one shipping the features
 
-- 👨‍💻 All of my projects are available at [https://cokyo-portfolio.netlify.app/](https://cokyo-portfolio.netlify.app/)
+<a href="https://github.com/Corny-YM">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7C3AED&center=true&vCenter=true&width=520&lines=Full-stack+web+developer;Next.js+%C2%B7+React+%C2%B7+TypeScript;Postgres+%C2%B7+Drizzle+%C2%B7+Vercel;Building+with+Claude+Code+%F0%9F%A4%96" alt="Typing intro" />
+</a>
 
-- 💬 Ask me about **TS, JS, PHP**
-
-- 📫 How to reach me **vietcong1508@gmail.com**
-
-- ⚡ Fun fact **I'm straight**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/nguyễn the anh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nguyễn the anh" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/thế michael" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="thế michael" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.gg/GtxGZ2FWZe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/GtxGZ2FWZe" height="30" width="40" /></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Corny-YM&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+  <a href="https://cokyo-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-cokyo-7c3aed?style=flat&logo=netlify&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=corny&show_icons=true&locale=en&layout=compact" alt="corny" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=corny&show_icons=true&locale=en" alt="corny" /></p>
+## 🧑‍💻 About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=corny&" alt="corny" /></p>
+- 🚀 Building full-stack apps with **Next.js (App Router), React 19 & TypeScript**
+- 🏸 Currently shipping **[ShuttleClub](https://shuttle-club-kit.vercel.app)** – a mobile-first PWA for badminton clubs: sessions, attendance, cost splitting, debts, chat & push notifications
+- 🤖 Pairing with **Claude Code** every day – from planning features to code review and docs
+- 🕷️ Automating the boring parts with **Puppeteer / Playwright** (crawlers, screenshots, end-to-end checks)
+- 🌱 Learning more about **Postgres performance, realtime apps and AI agents**
+- 💬 Ask me about **TypeScript, Next.js, React, Vue, PHP**
+- 📫 Reach me at **vietcong1508@gmail.com**
+- ⚡ Fun fact: I play badminton – and built an app so nobody has to split the court bill by hand again
+
+## 🛠️ Tech stack
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vue,ts,js,tailwind,sass,html,css&perline=9" alt="Frontend" />
+</p>
+
+**Backend & data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,java,postgres,mysql,mongodb,redis,prisma&perline=9" alt="Backend and data" />
+</p>
+
+**Tooling & deploy**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,docker,pnpm,vitest,linux,vscode,figma&perline=10" alt="Tooling" />
+</p>
+
+**AI & automation**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white" alt="Puppeteer" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
+</p>
+
+**Also working with**
+
+<p>
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon" />
+  <img src="https://img.shields.io/badge/Better_Auth-000000?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
+  <img src="https://img.shields.io/badge/HeroUI-000000?style=flat-square&logo=heroui&logoColor=white" alt="HeroUI" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Ably_Realtime-FF5416?style=flat-square" alt="Ably" />
+</p>
+
+## 📊 GitHub stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Corny-YM&show_icons=true&hide_border=true&bg_color=00000000&title_color=7c3aed&icon_color=7c3aed&text_color=7d8590&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Corny-YM&layout=compact&hide_border=true&bg_color=00000000&title_color=7c3aed&text_color=7d8590&langs_count=8" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=Corny-YM&hide_border=true&background=00000000&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED&sideLabels=7D8590&currStreakNum=7D8590&sideNums=7D8590&dates=7D8590&stroke=7D859033" alt="GitHub streak" />
+</div>
+
+## 🤝 Connect with me
+
+<p>
+  <a href="https://cokyo-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:vietcong1508@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://discord.gg/GtxGZ2FWZe"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <!-- Thay YOUR_FACEBOOK_ID / YOUR_YOUTUBE_HANDLE bằng link thật rồi bỏ comment -->
+  <!-- <a href="https://www.facebook.com/YOUR_FACEBOOK_ID"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a> -->
+  <!-- <a href="https://www.youtube.com/@YOUR_YOUTUBE_HANDLE"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a> -->
+</p>
+
+<div align="center">
+  <sub>🏸 Built with coffee, shuttlecocks and a little help from Claude Code</sub>
+</div>
