@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=corny&label=Profile%20views&color=0e75b6&style=flat" alt="corny" /> </p>
 
-- 🔭 I’m currently working on [AecomTech](https://www.facebook.com/AecomTech/)
-
 - 🌱 I’m currently learning **React, Vue**
 
 - 👨‍💻 All of my projects are available at [https://cokyo-portfolio.netlify.app/](https://cokyo-portfolio.netlify.app/)
