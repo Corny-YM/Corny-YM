@@ -25,7 +25,7 @@
 - 🕷️ Automating the boring parts with **Puppeteer / Playwright** (crawlers, screenshots, end-to-end checks)
 - 🌱 Learning more about **Postgres performance, realtime apps and AI agents**
 - 💬 Ask me about **TypeScript, Next.js, React, Vue, PHP**
-- 📫 Reach me at **vietcong1508@gmail.com**
+- 📫 Reach me at **corny15082002@gmail.com**
 - ⚡ Fun fact: I play badminton – and built an app so nobody has to split the court bill by hand again
 
 ## 🛠️ Tech stack
